@@ -1,0 +1,4 @@
+# Streamlit Cloud configuration
+[server]
+headless = true
+enableCORS = false
